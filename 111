@@ -1,0 +1,8 @@
+<h1>שחקו איקס עיגול 💛</h1>
+<p>נצחו או סיימו את המשחק כדי לגלות את ההפתעה!</p>
+
+<div class="board" id="board"></div>
+
+<div id="result" class="reveal hidden"></div>
+
+<audio id="cheer" src="https://www.soundjay.com/human/cheering-01.mp3"></audio>
